@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_photographs/wall-in-corfu-old-town.md",
-                "mode": "preview",
+                "file": "_portfolio/bracken-bracket.md",
+                "mode": "source",
                 "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "wall-in-corfu-old-town"
+              "title": "bracken-bracket"
             }
           }
         ],
@@ -153,8 +153,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
@@ -192,7 +192,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -216,35 +216,42 @@
   },
   "active": "e496a8e2c45111b4",
   "lastOpenFiles": [
+    "_site/portfolio/bracken-bracket/index.html",
+    "_site/portfolio/bracken-bracket",
+    "_site/uploads/artwork/Bracken-bracket.jpg",
+    "_site/daily/05-12-2026/index.html",
+    "_site/daily/05-12-2026",
+    "_site/daily/04-12-2026/index.html",
+    "_site/daily/04-12-2026",
+    "daily/05-12-2026.md",
+    "daily/04-12-2026.md",
+    "_portfolio/bracken-bracket.md",
+    "uploads/artwork/Bracken-bracket.jpg",
+    "daily/02-12-2026.md",
+    "_site/daily/03-12-2026/index.html",
+    "_site/daily/03-12-2026",
+    "daily/03-12-2026.md",
+    "daily/01-12-2026.md",
+    "_site/daily/02-12-2026/index.html",
+    "_site/daily/02-12-2026",
+    "_photographs/wall-in-corfu-old-town.md",
+    "_site/daily/01-12-2026/index.html",
     "daily/30-11-2026.md",
+    "_site/uploads/private/Upright_tri.jpg",
+    "uploads/private/Upright_tri.jpg",
     "_site/uploads/private/IMG_5414.jpeg",
     "uploads/private/IMG_5414.jpeg",
-    "_site/daily/30-11-2026/index.html",
-    "_site/daily/30-11-2026",
     "daily/25-11-2026.md",
     "_site/daily/unnamed.md",
     "daily/unnamed.md",
-    "_site/photographs/wall-in-corfu-old-town/index.html",
-    "_site/photographs/wall-in-corfu-old-town",
     "_site/uploads/photos/IMG_3514.jpeg",
     "uploads/photos/IMG_3514.jpeg",
     "_site/uploads/photos/IMG_5414.jpeg",
     "uploads/photos/IMG_5414.jpeg",
-    "_site/uploads/IMG_3514.jpeg",
-    "uploads/IMG_3514.jpeg",
-    "_photographs/wall-in-corfu-old-town.md",
     "_photographs/untitled.md",
-    "_site/daily/29-11-2026/index.html",
-    "_site/daily/29-11-2026",
     "daily/29-11-2026.md",
-    "_site/daily/28-11-2026/index.html",
-    "_site/daily/28-11-2026",
     "daily/28-11-2026.md",
-    "_site/daily/27-11-2026/index.html",
-    "_site/daily/27-11-2026",
     "daily/27-11-2026.md",
-    "_site/uploads/private/measured_mushroom.jpeg",
-    "_site/uploads/photos/treesatnight.jpeg",
     "_photographs/trees-at-night.md",
     "daily/26-11-2026.md",
     "daily/24-11-2026.md",
@@ -255,12 +262,6 @@
     "_articles/untitled.md",
     "_photographs/five-photos-from-a-forest-walk.md",
     "_photographs/five-photos-from-a-woods-walk.md",
-    "_site/daily/21-11-2026.md",
-    "_projects/stoneandmirrors.md",
-    "obsidian_templates/daily-note.md",
-    "_photographs/leaves-grounded.md",
-    "_projects/www.substack.com.md",
-    "_portfolio/smoke-bush.md",
     "newsletters/November 2025.canvas",
     "newsletters/Untitled 1.canvas",
     "docs/private/Teaching_Hold/Multiplatform Publishing/Assignment1.canvas",

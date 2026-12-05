@@ -1,5 +1,5 @@
 {
-  "version": "4.3.0",
+  "version": "4.4.2",
   "templates": {
     "common": {
       "main": "title.replace(new RegExp(\"#pattern#\", \"#flags#\"), \"#relacement#\");",
@@ -34,6 +34,8 @@
     "explorer": {
       "enabled": true,
       "sort": true,
+      "folderTitles": false,
+      "indexNoteName": "index.md",
       "templates": {
         "main": "",
         "fallback": ""

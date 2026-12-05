@@ -143,19 +143,22 @@ var en_default = {
   mastodonAccount: "Mastodon account",
   mastodonServer: "Mastodon server",
   mastodonServerHelp: "Enter your server, for example mastodon.social.",
-  mastodonConnectionHelp: "Connect to also publish Substack Notes on Mastodon. Long Notes are shortened with ... while keeping their original links.",
+  mastodonConnectionHelp: "Connect to also publish Substack Notes on Mastodon. Long Notes become an opening excerpt with images and one link to the complete Substack Note.",
   mastodonAwaitingAuthorization: "Authorize To Substack in your browser. You will return to Obsidian automatically.",
   mastodonConnected: "Connected to {account}",
   mastodonConnectionFailed: "Could not connect to Mastodon. Check the server and try again.",
   mastodonInvalidServer: "Enter a valid HTTPS Mastodon server address.",
   mastodonAuthorizationFailed: "Mastodon authorization was denied, interrupted, or expired. Connect again.",
-  mastodonSessionExpired: "Reconnect your Mastodon account in the To Substack settings.",
+  mastodonSessionExpired: "Mastodon connection is missing or expired. Sign in again to publish.",
+  reconnectMastodon: "Reconnect Mastodon",
+  publishMastodon: "Publish on Mastodon",
+  mastodonReconnectThenPublish: "Authorize the connection in your browser, then click \u201CPublish on Mastodon\u201D. This Note is already published on Substack.",
   mastodonSaveFailed: "Could not save the Mastodon connection. Connect again.",
   mastodonRevokeFailed: "Mastodon is disconnected locally. Revoke To Substack in your Mastodon account settings to remove its server access.",
   mastodonInstanceUnsupported: "This Mastodon server did not provide supported posting limits.",
   mastodonPublicationUncertain: "Mastodon did not confirm publication. Check your Mastodon profile before trying again.",
   mastodonTooManyImages: "Mastodon accepts at most {limit} images per post on this server.",
-  mastodonTooManyLinks: "The links in this Note exceed this Mastodon server\u2019s character limit. The Mastodon post was not sent.",
+  mastodonTooManyLinks: "This Mastodon server\u2019s character limit is too short to include the link to the Substack Note. The Mastodon post was not sent.",
   mastodonImageUnsupported: "This Mastodon server does not support one of the images.",
   mastodonImageTooLarge: "An image exceeds this Mastodon server\u2019s size limit.",
   mastodonImageFailed: "Mastodon could not finish processing an image. The Mastodon post was not sent.",
@@ -283,19 +286,22 @@ var fr_default = {
   mastodonAccount: "Compte Mastodon",
   mastodonServer: "Serveur Mastodon",
   mastodonServerHelp: "Indiquez votre serveur, par exemple mastodon.social.",
-  mastodonConnectionHelp: "Connectez-vous pour publier aussi les Notes Substack sur Mastodon. Les Notes longues sont raccourcies avec ... en conservant leurs liens d\u2019origine.",
+  mastodonConnectionHelp: "Connectez-vous pour publier aussi les Notes Substack sur Mastodon. Les Notes longues deviennent un extrait du d\xE9but avec les images et un seul lien vers la Note Substack compl\xE8te.",
   mastodonAwaitingAuthorization: "Autorisez To Substack dans votre navigateur. Vous reviendrez automatiquement dans Obsidian.",
   mastodonConnected: "Connect\xE9 \xE0 {account}",
   mastodonConnectionFailed: "Impossible de joindre Mastodon. V\xE9rifiez le serveur et r\xE9essayez.",
   mastodonInvalidServer: "Indiquez une adresse HTTPS valide de serveur Mastodon.",
   mastodonAuthorizationFailed: "L\u2019autorisation Mastodon a \xE9t\xE9 refus\xE9e, interrompue ou a expir\xE9. Reconnectez-vous.",
-  mastodonSessionExpired: "Reconnectez votre compte Mastodon dans les r\xE9glages To Substack.",
+  mastodonSessionExpired: "Connexion Mastodon absente ou expir\xE9e. Reconnectez-vous pour publier.",
+  reconnectMastodon: "Reconnecter Mastodon",
+  publishMastodon: "Publier sur Mastodon",
+  mastodonReconnectThenPublish: "Autorisez la connexion dans votre navigateur, puis cliquez sur \xAB Publier sur Mastodon \xBB. Cette Note est d\xE9j\xE0 publi\xE9e sur Substack.",
   mastodonSaveFailed: "Impossible d\u2019enregistrer la connexion Mastodon. Reconnectez-vous.",
   mastodonRevokeFailed: "Mastodon est d\xE9connect\xE9 localement. R\xE9voquez To Substack dans les r\xE9glages de votre compte Mastodon pour supprimer son acc\xE8s au serveur.",
   mastodonInstanceUnsupported: "Ce serveur Mastodon ne fournit pas de limites de publication prises en charge.",
   mastodonPublicationUncertain: "Mastodon ne confirme pas la publication. V\xE9rifiez votre profil Mastodon avant de recommencer.",
   mastodonTooManyImages: "Ce serveur Mastodon accepte au maximum {limit} images par publication.",
-  mastodonTooManyLinks: "Les liens de cette Note d\xE9passent la limite de caract\xE8res de ce serveur Mastodon. La publication Mastodon n\u2019a pas \xE9t\xE9 envoy\xE9e.",
+  mastodonTooManyLinks: "La limite de caract\xE8res de ce serveur Mastodon est trop courte pour inclure le lien vers la Note Substack. La publication Mastodon n\u2019a pas \xE9t\xE9 envoy\xE9e.",
   mastodonImageUnsupported: "Ce serveur Mastodon ne prend pas en charge une des images.",
   mastodonImageTooLarge: "Une image d\xE9passe la taille maximale de ce serveur Mastodon.",
   mastodonImageFailed: "Mastodon n\u2019a pas pu terminer le traitement d\u2019une image. La publication Mastodon n\u2019a pas \xE9t\xE9 envoy\xE9e.",
@@ -482,6 +488,13 @@ async function publishDraft(session, newsletter, draftId, sectionId) {
 async function publishNote(session, body) {
   const images = /* @__PURE__ */ new Set();
   let hasText = false;
+  const linkHref = (node) => {
+    var _a, _b, _c;
+    return node.type === "text" ? (_c = (_b = (_a = node.marks) == null ? void 0 : _a.find((mark) => {
+      var _a2;
+      return mark.type === "link" && /^(https?:\/\/|mailto:|#)/i.test(((_a2 = mark.attrs) == null ? void 0 : _a2.href) || "");
+    })) == null ? void 0 : _b.attrs) == null ? void 0 : _c.href : void 0;
+  };
   const convert = (node) => {
     var _a, _b, _c, _d;
     if (node.type === "image2") {
@@ -505,8 +518,23 @@ async function publishNote(session, body) {
       return { type: "text", text: "\n" };
     if (node.type === "horizontal_rule")
       return { type: "paragraph", content: [{ type: "text", text: "---" }] };
-    const content = (_c = node.content) == null ? void 0 : _c.map(convert).filter((child) => child !== null);
-    const marks = (_d = node.marks) == null ? void 0 : _d.map((mark) => ({ ...mark, type: mark.type === "strong" ? "bold" : mark.type === "em" ? "italic" : mark.type }));
+    const content = (_c = node.content) == null ? void 0 : _c.reduce((children, child, index, siblings) => {
+      const converted = convert(child);
+      if (!converted)
+        return children;
+      children.push(converted);
+      const href = linkHref(child);
+      if (!href || siblings[index + 1] && linkHref(siblings[index + 1]) === href)
+        return children;
+      let start = index;
+      while (start > 0 && linkHref(siblings[start - 1]) === href)
+        start--;
+      const label = siblings.slice(start, index + 1).map((part) => part.text || "").join("");
+      if (label !== href)
+        children.push({ type: "text", text: ` (${href})` });
+      return children;
+    }, []);
+    const marks = (_d = node.marks) == null ? void 0 : _d.filter((mark) => mark.type !== "link").map((mark) => ({ ...mark, type: mark.type === "strong" ? "bold" : mark.type === "em" ? "italic" : mark.type }));
     if (node.type === "heading")
       return { type: "paragraph", content: content == null ? void 0 : content.map((child) => {
         var _a2;
@@ -770,6 +798,10 @@ var import_obsidian4 = require("obsidian");
 var import_obsidian3 = require("obsidian");
 var SCOPES = "read:accounts write:statuses write:media";
 var MastodonError = class extends Error {
+  constructor(message, reconnect = false) {
+    super(message);
+    this.reconnect = reconnect;
+  }
 };
 function isRecord2(value) {
   return !!value && typeof value === "object" && !Array.isArray(value);
@@ -790,7 +822,7 @@ function normalizeMastodonServer(value) {
 async function request2(server, path, options = {}, token, timeoutMs = 15e3) {
   const origin = normalizeMastodonServer(server);
   if (token !== void 0 && !isSecret(token))
-    throw new MastodonError(t("mastodonSessionExpired"));
+    throw new MastodonError(t("mastodonSessionExpired"), true);
   let timeout;
   const uncertain = path === "/api/v1/statuses" && options.method === "POST";
   try {
@@ -803,7 +835,7 @@ async function request2(server, path, options = {}, token, timeoutMs = 15e3) {
       timeout = window.setTimeout(() => reject(new MastodonError(t(uncertain ? "mastodonPublicationUncertain" : "mastodonConnectionFailed"))), timeoutMs);
     })]);
     if (response.status === 401 || response.status === 403)
-      throw new MastodonError(t("mastodonSessionExpired"));
+      throw new MastodonError(t("mastodonSessionExpired"), true);
     if (response.status < 200 || response.status >= 300)
       throw new MastodonError(t(uncertain ? "mastodonPublicationUncertain" : "mastodonConnectionFailed"));
     return response;
@@ -867,13 +899,13 @@ function parseMastodonSession(value) {
       throw new Error();
     return { server: normalizeMastodonServer(session.server), accessToken: session.accessToken, clientId: session.clientId, clientSecret: session.clientSecret, account: session.account };
   } catch (e) {
-    throw new MastodonError(t("mastodonSessionExpired"));
+    throw new MastodonError(t("mastodonSessionExpired"), true);
   }
 }
 async function revokeMastodonSession(session) {
   await request2(session.server, "/oauth/revoke", { method: "POST", body: JSON.stringify({ client_id: session.clientId, client_secret: session.clientSecret, token: session.accessToken }) });
 }
-function mastodonStatusText(body, maxCharacters, reservedPerUrl) {
+function mastodonStatusText(body, maxCharacters, reservedPerUrl, sourceUrl) {
   const plain = (node) => {
     var _a, _b, _c;
     if (node.type === "image2")
@@ -896,24 +928,16 @@ function mastodonStatusText(body, maxCharacters, reservedPerUrl) {
   };
   if (tokens.reduce((sum, token) => sum + cost(token), 0) <= maxCharacters)
     return text;
-  const links = [...new Set(tokens.filter(isUrl))];
-  const suffix = links.length ? `
-
-${links.join("\n")}` : "";
-  const budget = maxCharacters - links.reduce((sum, url) => sum + cost(url), 0) - (links.length ? links.length + 1 : 0) - 3;
-  if (budget < 0)
+  if (reservedPerUrl > maxCharacters)
     throw new MastodonError(t("mastodonTooManyLinks"));
-  let shortened = "";
-  let used = 0;
-  for (const token of tokens) {
-    if (isUrl(token))
-      continue;
-    if (used + cost(token) > budget)
-      break;
-    shortened += token;
-    used += cost(token);
-  }
-  return `${shortened.replace(/\s+$/, "")}...${suffix}`;
+  const budget = maxCharacters - reservedPerUrl - 2 - 3;
+  if (budget <= 0)
+    return sourceUrl;
+  const excerpt = tokens.filter((token) => !isUrl(token)).join("").replace(/[ \t]+/g, " ").trim();
+  const shortened = Array.from(excerpt).slice(0, budget).join("").replace(/\s+$/, "");
+  return shortened ? `${shortened}...
+
+${sourceUrl}` : sourceUrl;
 }
 async function publishMastodonNote(session, body, sourceUrl) {
   if (!/^https:\/\/substack\.com\/note\/c-[1-9][0-9]*$/.test(sourceUrl))
@@ -924,7 +948,7 @@ async function publishMastodonNote(session, body, sourceUrl) {
   const media = configuration && isRecord2(configuration.media_attachments) ? configuration.media_attachments : null;
   if (!statuses || !media || typeof statuses.max_characters !== "number" || !Number.isSafeInteger(statuses.max_characters) || statuses.max_characters <= 0 || typeof statuses.max_media_attachments !== "number" || !Number.isSafeInteger(statuses.max_media_attachments) || statuses.max_media_attachments < 0 || typeof statuses.characters_reserved_per_url !== "number" || !Number.isSafeInteger(statuses.characters_reserved_per_url) || statuses.characters_reserved_per_url < 0 || typeof media.image_size_limit !== "number" || !Number.isSafeInteger(media.image_size_limit) || media.image_size_limit <= 0 || !Array.isArray(media.supported_mime_types) || !media.supported_mime_types.every((mime) => typeof mime === "string"))
     throw new MastodonError(t("mastodonInstanceUnsupported"));
-  const status = mastodonStatusText(body, statuses.max_characters, statuses.characters_reserved_per_url);
+  const status = mastodonStatusText(body, statuses.max_characters, statuses.characters_reserved_per_url, sourceUrl);
   const images = /* @__PURE__ */ new Map();
   const collect = (node) => {
     var _a;
@@ -1179,7 +1203,7 @@ var PostModal = class extends import_obsidian4.Modal {
     let submit;
     const description = this.contentEl.createEl("p");
     const updateDescription = () => {
-      const mirror = !!this.plugin.mastodonAccount;
+      const mirror = !!this.plugin.mastodonAccount || !!this.plugin.settings.mastodonSecretId;
       description.setText(this.selectedMarkdown !== void 0 ? t(mirror ? "publishSelectedTextBoth" : "publishSelectedText") : t(selected === NOTE_DESTINATION ? mirror ? "publishNoteBoth" : "publishNoteFromNote" : "createDraftFromNote", { note: this.file.basename }));
     };
     updateDescription();
@@ -1213,20 +1237,7 @@ var PostModal = class extends import_obsidian4.Modal {
             this.contentEl.empty();
             this.contentEl.createEl("p", { text: t("notePublished") });
             this.contentEl.createEl("a", { text: t("openNote"), href: url2, attr: { target: "_blank", rel: "noopener" } });
-            if (this.plugin.mastodonAccount) {
-              const mastodonStatus = this.contentEl.createEl("p", { text: t("publishingMastodon"), attr: { role: "status", "aria-live": "polite" } });
-              try {
-                const mastodon = this.plugin.getMastodonSession();
-                if (!mastodon)
-                  throw new MastodonError(t("mastodonSessionExpired"));
-                const mastodonUrl = await publishMastodonNote(mastodon, post.body, url2);
-                mastodonStatus.setText(t("mastodonPublished"));
-                this.contentEl.createEl("a", { text: t("openMastodonPost"), href: mastodonUrl, attr: { target: "_blank", rel: "noopener" } });
-              } catch (error) {
-                mastodonStatus.setAttribute("role", "alert");
-                mastodonStatus.setText(error instanceof MastodonError ? error.message : t("mastodonPublicationUncertain"));
-              }
-            }
+            await this.mirrorNote(post.body, url2);
             return;
           }
           if (!newsletter)
@@ -1255,6 +1266,65 @@ var PostModal = class extends import_obsidian4.Modal {
         }
       });
     });
+  }
+  async mirrorNote(body, sourceUrl) {
+    if (!this.plugin.settings.mastodonSecretId && !this.plugin.mastodonAccount)
+      return;
+    const status = this.contentEl.createEl("p", { text: t("publishingMastodon"), attr: { role: "status", "aria-live": "polite" } });
+    const actions = new import_obsidian4.Setting(this.contentEl);
+    actions.settingEl.hidden = true;
+    let busy = false;
+    let finished = false;
+    const publish = async () => {
+      if (busy || finished || !this.modalEl.isConnected)
+        return;
+      if (this.plugin.hasMastodonLogin || this.plugin.mastodonBusy) {
+        status.setText(t("mastodonReconnectThenPublish"));
+        actions.settingEl.hidden = false;
+        return;
+      }
+      busy = true;
+      actions.settingEl.hidden = true;
+      status.setAttribute("role", "status");
+      status.setText(t("publishingMastodon"));
+      try {
+        const session = this.plugin.getMastodonSession();
+        if (!session)
+          throw new MastodonError(t("mastodonSessionExpired"), true);
+        const url = await publishMastodonNote(session, body, sourceUrl);
+        finished = true;
+        status.setText(t("mastodonPublished"));
+        this.contentEl.createEl("a", { text: t("openMastodonPost"), href: url, attr: { target: "_blank", rel: "noopener" } });
+      } catch (error) {
+        status.setAttribute("role", "alert");
+        status.setText(error instanceof MastodonError ? error.message : t("mastodonPublicationUncertain"));
+        if (error instanceof MastodonError && error.reconnect) {
+          this.plugin.mastodonAccount = "";
+          this.plugin.mastodonError = error.message;
+          actions.settingEl.hidden = false;
+        } else {
+          finished = true;
+        }
+      } finally {
+        busy = false;
+      }
+    };
+    actions.addButton((button) => button.setButtonText(t("reconnectMastodon")).onClick(async () => {
+      if (busy || finished || !this.modalEl.isConnected)
+        return;
+      button.setDisabled(true);
+      try {
+        await this.plugin.connectMastodon();
+        status.setText(this.plugin.mastodonError || t("mastodonReconnectThenPublish"));
+      } catch (error) {
+        status.setAttribute("role", "alert");
+        status.setText(error instanceof MastodonError ? error.message : t("mastodonConnectionFailed"));
+      } finally {
+        button.setDisabled(false);
+      }
+    }));
+    actions.addButton((button) => button.setButtonText(t("publishMastodon")).onClick(publish));
+    await publish();
   }
   async showPublicationControls(session, newsletter, draftId, title) {
     const status = this.contentEl.createEl("p", { text: t("loadingCategories"), attr: { role: "status", "aria-live": "polite" } });
