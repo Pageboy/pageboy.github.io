@@ -17,6 +17,4 @@ nft:
 ---
 Bracken is abundant throughout the fields and woodland, and I chose this photograph for its fern fronds, which shows two stages of change. The bracken is transforming from a brilliant green to a lemon yellow. I have explored how the natural lines of the fern stalks can be echoed through geometric construction in this act of combining the image with the arcs and their alignment. 
 
-<!--and-->
-
 I took the photograph used within this piece in August 2024. This work is in progress, yet to be mounted to the 535mm square panel.
