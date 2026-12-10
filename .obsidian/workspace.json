@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_portfolio/bracken-bracket.md",
+                "file": "_photographs/three-arches-at-beaulieu-abbey.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "bracken-bracket"
+              "title": "three-arches-at-beaulieu-abbey"
             }
           }
         ],
@@ -192,7 +192,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -214,28 +214,75 @@
       "vault-file-renamer:Vault File Renamer": false
     }
   },
-  "active": "e496a8e2c45111b4",
+  "floating": {
+    "id": "a1bd11ff535379eb",
+    "type": "floating",
+    "children": [
+      {
+        "id": "9ae126c4f962d902",
+        "type": "window",
+        "children": [
+          {
+            "id": "7586ea1024bd1967",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "34687e070564e611",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://substack.com/profile/74074896-chris-jennings/note/c-409248359",
+                    "title": "(2) Chris Jennings (@chrisjenningsart): \"Three Arches The remains of the Abbey The Abbey was founded by King John in the 13th century before being destroyed on the orders of King Henry VIII in 1538. The abbey ruins can be seen in the grounds of the Beaulieu Estate in the New Forest area of Hampshire, England. I have…\"",
+                    "mode": "webview"
+                  },
+                  "icon": "globe-2",
+                  "title": "(2) Chris Jennings (@chrisjenningsart): \"Three Arches The remains of the Abbey The Abbey was founded by King John in the 13th century before being destroyed on the orders of King Henry VIII in 1538. The abbey ruins can be seen in the grounds of the Beaulieu Estate in the New Forest area of Hampshire, England. I have…\""
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 768,
+        "y": 256,
+        "width": 1024,
+        "height": 800,
+        "maximize": false,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "34687e070564e611",
   "lastOpenFiles": [
-    "_site/portfolio/bracken-bracket/index.html",
-    "_site/portfolio/bracken-bracket",
+    "_photographs/three-arches-at-beaulieu-abbey.md",
+    "_site/photographs/three-arches-at-beaulieu-abbey/index.html",
+    "_site/photographs/three-arches-at-beaulieu-abbey",
+    "_site/uploads/photos/3arches_beauliue_abbey.jpg",
+    "daily/10-12-2026.md",
+    "uploads/photos/3arches_beauliue_abbey.jpg",
+    "_site/daily/10-12-2026/index.html",
+    "_site/daily/10-12-2026",
+    "daily/09-12-2026.md",
+    "_site/uploads/IMG_5432.jpeg",
+    "uploads/IMG_5432.jpeg",
+    "_site/daily/09-12-2026/index.html",
+    "_site/daily/09-12-2026",
+    "daily/07-12-2026.md",
+    "_site/daily/07-12-2026/index.html",
+    "_site/daily/07-12-2026",
+    "daily/06-12-2026.md",
+    "_portfolio/bracken-bracket.md",
+    "_site/daily/06-12-2026/index.html",
+    "_site/daily/06-12-2026",
     "_site/uploads/artwork/Bracken-bracket.jpg",
-    "_site/daily/05-12-2026/index.html",
-    "_site/daily/05-12-2026",
-    "_site/daily/04-12-2026/index.html",
-    "_site/daily/04-12-2026",
     "daily/05-12-2026.md",
     "daily/04-12-2026.md",
-    "_portfolio/bracken-bracket.md",
     "uploads/artwork/Bracken-bracket.jpg",
     "daily/02-12-2026.md",
-    "_site/daily/03-12-2026/index.html",
-    "_site/daily/03-12-2026",
     "daily/03-12-2026.md",
     "daily/01-12-2026.md",
-    "_site/daily/02-12-2026/index.html",
-    "_site/daily/02-12-2026",
     "_photographs/wall-in-corfu-old-town.md",
-    "_site/daily/01-12-2026/index.html",
     "daily/30-11-2026.md",
     "_site/uploads/private/Upright_tri.jpg",
     "uploads/private/Upright_tri.jpg",
@@ -244,11 +291,6 @@
     "daily/25-11-2026.md",
     "_site/daily/unnamed.md",
     "daily/unnamed.md",
-    "_site/uploads/photos/IMG_3514.jpeg",
-    "uploads/photos/IMG_3514.jpeg",
-    "_site/uploads/photos/IMG_5414.jpeg",
-    "uploads/photos/IMG_5414.jpeg",
-    "_photographs/untitled.md",
     "daily/29-11-2026.md",
     "daily/28-11-2026.md",
     "daily/27-11-2026.md",
@@ -257,11 +299,6 @@
     "daily/24-11-2026.md",
     "_articles/my-work-at-art-expo-bruxelles.md",
     "daily/23-11-2026.md",
-    "daily/22-11-2026.md",
-    "daily/21-11-2026.md",
-    "_articles/untitled.md",
-    "_photographs/five-photos-from-a-forest-walk.md",
-    "_photographs/five-photos-from-a-woods-walk.md",
     "newsletters/November 2025.canvas",
     "newsletters/Untitled 1.canvas",
     "docs/private/Teaching_Hold/Multiplatform Publishing/Assignment1.canvas",

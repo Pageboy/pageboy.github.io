@@ -31,6 +31,9 @@
   
 
           <div class="excerpt">
+            {%- if art.metadescription -%}
+            <h2 class="subtitle">{{ art.metadescription }}</h2>
+    {%- endif -%}
               {{ art.excerpt }}
           </div>
                     {%- assign date = art.date -%}

@@ -1271,8 +1271,7 @@ var PostModal = class extends import_obsidian4.Modal {
     if (!this.plugin.settings.mastodonSecretId && !this.plugin.mastodonAccount)
       return;
     const status = this.contentEl.createEl("p", { text: t("publishingMastodon"), attr: { role: "status", "aria-live": "polite" } });
-    const actions = new import_obsidian4.Setting(this.contentEl);
-    actions.settingEl.hidden = true;
+    let actions;
     let busy = false;
     let finished = false;
     const publish = async () => {
@@ -1280,11 +1279,12 @@ var PostModal = class extends import_obsidian4.Modal {
         return;
       if (this.plugin.hasMastodonLogin || this.plugin.mastodonBusy) {
         status.setText(t("mastodonReconnectThenPublish"));
-        actions.settingEl.hidden = false;
+        showActions();
         return;
       }
       busy = true;
-      actions.settingEl.hidden = true;
+      actions == null ? void 0 : actions.settingEl.remove();
+      actions = void 0;
       status.setAttribute("role", "status");
       status.setText(t("publishingMastodon"));
       try {
@@ -1301,7 +1301,7 @@ var PostModal = class extends import_obsidian4.Modal {
         if (error instanceof MastodonError && error.reconnect) {
           this.plugin.mastodonAccount = "";
           this.plugin.mastodonError = error.message;
-          actions.settingEl.hidden = false;
+          showActions();
         } else {
           finished = true;
         }
@@ -1309,21 +1309,26 @@ var PostModal = class extends import_obsidian4.Modal {
         busy = false;
       }
     };
-    actions.addButton((button) => button.setButtonText(t("reconnectMastodon")).onClick(async () => {
-      if (busy || finished || !this.modalEl.isConnected)
+    const showActions = () => {
+      if (actions)
         return;
-      button.setDisabled(true);
-      try {
-        await this.plugin.connectMastodon();
-        status.setText(this.plugin.mastodonError || t("mastodonReconnectThenPublish"));
-      } catch (error) {
-        status.setAttribute("role", "alert");
-        status.setText(error instanceof MastodonError ? error.message : t("mastodonConnectionFailed"));
-      } finally {
-        button.setDisabled(false);
-      }
-    }));
-    actions.addButton((button) => button.setButtonText(t("publishMastodon")).onClick(publish));
+      actions = new import_obsidian4.Setting(this.contentEl);
+      actions.addButton((button) => button.setButtonText(t("reconnectMastodon")).onClick(async () => {
+        if (busy || finished || !this.modalEl.isConnected)
+          return;
+        button.setDisabled(true);
+        try {
+          await this.plugin.connectMastodon();
+          status.setText(this.plugin.mastodonError || t("mastodonReconnectThenPublish"));
+        } catch (error) {
+          status.setAttribute("role", "alert");
+          status.setText(error instanceof MastodonError ? error.message : t("mastodonConnectionFailed"));
+        } finally {
+          button.setDisabled(false);
+        }
+      }));
+      actions.addButton((button) => button.setButtonText(t("publishMastodon")).onClick(publish));
+    };
     await publish();
   }
   async showPublicationControls(session, newsletter, draftId, title) {

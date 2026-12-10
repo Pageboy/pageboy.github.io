@@ -632,6 +632,13 @@ max-height: 100%;
     font-size: 95%;
 }
 
+.excerpt .subtitle {
+    font-weight: bold;
+    margin-top: 5px;
+    color: #060045;
+    font-size: 100%;
+}
+
 .tag-list {
     width: 100%;
     font-size: 0.9em;

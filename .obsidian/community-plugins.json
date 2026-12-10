@@ -17,5 +17,6 @@
   "to-substack",
   "simple-image-inserter",
   "ink",
-  "local-media-embedder"
+  "local-media-embedder",
+  "editing-toolbar"
 ]
