@@ -1,7 +1,6 @@
 ---
-title:
-date: 2026-11-22T12:15:00
-updated:
+title: Today - {{date:dddd, MMMM D, YYYY}} 
+date: {{date}}
 tags:
   - daily-note
 ---

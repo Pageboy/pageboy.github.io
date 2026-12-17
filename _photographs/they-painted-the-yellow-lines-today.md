@@ -1,6 +1,6 @@
 ---
-date:
-updated:
+date: 2026-12-15T16:05:00
+updated: 17-12-2026
 title: New yellow lines in our street
 metadescription: Double yellow lines means no parking
 image: ../uploads/photos/Yellowlines.jpeg

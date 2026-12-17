@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_portfolio/firethorn.md",
-                "mode": "source",
+                "file": "_photographs/they-painted-the-yellow-lines-today.md",
+                "mode": "preview",
                 "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "firethorn"
+              "title": "they-painted-the-yellow-lines-today"
             }
           }
         ],
@@ -215,59 +215,34 @@
       "vault-file-renamer:Vault File Renamer": false
     }
   },
-  "floating": {
-    "id": "a1bd11ff535379eb",
-    "type": "floating",
-    "children": [
-      {
-        "id": "9ae126c4f962d902",
-        "type": "window",
-        "children": [
-          {
-            "id": "7586ea1024bd1967",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "34687e070564e611",
-                "type": "leaf",
-                "state": {
-                  "type": "webviewer",
-                  "state": {
-                    "url": "https://substack.com/profile/74074896-chris-jennings/note/c-409248359",
-                    "title": "Chris Jennings (@chrisjenningsart): \"Three Arches The remains of the Beaulieu Abbey The Abbey was founded by King John in the 13th century before being destroyed on the orders of King Henry VIII in 1538. The abbey ruins can be seen in the grounds of the Beaulieu Estate in the New Forest area of Hampshire, England…\"",
-                    "mode": "webview"
-                  },
-                  "icon": "globe-2",
-                  "title": "Chris Jennings (@chrisjenningsart): \"Three Arches The remains of the Beaulieu Abbey The Abbey was founded by King John in the 13th century before being destroyed on the orders of King Henry VIII in 1538. The abbey ruins can be seen in the grounds of the Beaulieu Estate in the New Forest area of Hampshire, England…\""
-                }
-              }
-            ]
-          }
-        ],
-        "direction": "vertical",
-        "x": 768,
-        "y": 256,
-        "width": 1024,
-        "height": 800,
-        "maximize": false,
-        "zoom": 0
-      }
-    ]
-  },
-  "active": "d886f93a66ee3a62",
+  "active": "490ad588aeee62f5",
   "lastOpenFiles": [
-    "pages/cv.md",
-    "daily/17-12-2026.md",
-    "_projects/three_segments.md",
+    "_photographs/autumn-at-the-arboretum.md",
+    "_photographs/untitled.md",
+    "_photographs/cornmarket-street.md",
+    "_portfolio/maple-grass-in-the-autumn-garden.md",
+    "obsidian_templates/photograph.md",
+    "obsidian_templates/daily-note.md",
+    "_photographs/hanging-chain.md",
+    "_photographs/three-arches-at-beaulieu-abbey.md",
+    "_photographs/wall-in-corfu-old-town.md",
+    "_photographs/they-painted-the-yellow-lines-today.md",
+    "_photographs/trees-at-night.md",
     "_photographs/a-walk-in-the-park.md",
+    "obsidian_templates/portfolio.md",
+    "obsidian_templates/blog.md",
+    "daily/17-12-2026.md",
+    "_portfolio/untitled.md",
+    "_portfolio/firethorn.md",
+    "_photographs/yellow-lines.md",
+    "pages/cv.md",
+    "_projects/three_segments.md",
     "uploads/private/IMG_5444.jpeg",
     "uploads/IMG_5444.jpeg",
     "daily/16-12-2026.md",
     "uploads/photos/Yellowlines.jpeg",
     "uploads/photos/IMG_5436 1.jpeg",
     "uploads/IMG_5436 1.jpeg",
-    "_photographs/they-painted-the-yellow-lines-today.md",
-    "_photographs/untitled.md",
     "uploads/IMG_5436.jpeg",
     "daily/15-12-2026.md",
     "daily/15-12-2026-2.md",
@@ -277,7 +252,6 @@
     "daily/14-12-2026.md",
     "uploads/photos/walkinthepark7.jpeg",
     "_site/uploads/photos/walkinthepark7.jpeg",
-    "_photographs/three-arches-at-beaulieu-abbey.md",
     "_site/photographs/a-walk-in-the-park/index.html",
     "_site/photographs/a-walk-in-the-park",
     "_site/daily/13-12-2026/index.html",
@@ -285,23 +259,10 @@
     "daily/13-12-2026.md",
     "_site/photographs/three-arches-at-beaulieu-abbey/index.html",
     "_site/photographs/three-arches-at-beaulieu-abbey",
-    "daily/10-12-2026.md",
     "_site/daily/10-12-2026/index.html",
     "_site/daily/10-12-2026",
-    "daily/09-12-2026.md",
     "_site/daily/09-12-2026/index.html",
     "_site/daily/09-12-2026",
-    "daily/07-12-2026.md",
-    "daily/06-12-2026.md",
-    "_portfolio/bracken-bracket.md",
-    "daily/05-12-2026.md",
-    "daily/04-12-2026.md",
-    "daily/02-12-2026.md",
-    "daily/03-12-2026.md",
-    "daily/01-12-2026.md",
-    "_photographs/wall-in-corfu-old-town.md",
-    "daily/30-11-2026.md",
-    "daily/25-11-2026.md",
     "newsletters/November 2025.canvas",
     "newsletters/Untitled 1.canvas",
     "docs/private/Teaching_Hold/Multiplatform Publishing/Assignment1.canvas",

@@ -1,6 +1,6 @@
 ---
-date:
-updated:
+date: {{date}} {{time}}
+updated: {{date}}
 title:
 metadescription:
 image:

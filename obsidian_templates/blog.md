@@ -1,8 +1,8 @@
 ---
 title:
 metadescription:
-date:
-updated:
+date: {{date}}
+updated: {{date}}
 layout: post
 image:
 caption:
