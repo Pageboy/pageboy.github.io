@@ -177,8 +177,8 @@
             "state": {
               "type": "git-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "git-view"
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           },
           {
@@ -192,12 +192,11 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 300.5,
-    "collapsed": true
+    "width": 300.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -215,7 +214,7 @@
       "vault-file-renamer:Vault File Renamer": false
     }
   },
-  "active": "490ad588aeee62f5",
+  "active": "a9ac8459ddead1f6",
   "lastOpenFiles": [
     "_photographs/autumn-at-the-arboretum.md",
     "_photographs/untitled.md",
