@@ -3,12 +3,14 @@ date: 2026-12-15T16:05:00
 updated: 17-12-2026
 title: New yellow lines in our street
 metadescription: Double yellow lines means no parking
-image: ../uploads/photos/Yellowlines.jpeg
+image: /uploads/photos/Yellowlines.jpeg
 caption: Double Yellow Lines and Drain in the Gutter
 source: Apple iPhone 16 Pro
 layout: photo
 section: Photography
 tags:
+  - observations
+  - photography
 solo: false
 published: true
 flickr_album: flickr
