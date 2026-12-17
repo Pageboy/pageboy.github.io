@@ -19,8 +19,8 @@
     margin-left: auto;
 }
 
-.metaedit-dataview-empty-header {
-    border: none;
+.metaedit-bulk-modal .setting-items {
+    padding: var(--size-4-4);
 }
 
 .metaedit-bulk-modal-description {

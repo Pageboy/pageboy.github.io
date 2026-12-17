@@ -23,4 +23,4 @@ I find this extraordinary burst of red and orange in the hedgerow. Before using 
 
 <!--and-->
 
-![Firethorn in the Studio](../uploads/photos/firethorn_studio.jpg)
+![Firethorn in the Studio](../uploads/artwork/firethorn_studio.jpg)

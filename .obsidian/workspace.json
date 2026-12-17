@@ -13,9 +13,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_photographs/a-walk-in-the-park.md",
+                "file": "_portfolio/firethorn.md",
                 "mode": "source",
-                "source": false,
+                "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "a-walk-in-the-park"
+              "title": "firethorn"
             }
           }
         ],
@@ -91,7 +91,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 375.07421875
+    "width": 253.1953125
   },
   "right": {
     "id": "13fd9d4d78d9f053",
@@ -196,18 +196,19 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300.5
+    "width": 300.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
+      "daily-notes:Open today's daily note": false,
       "bases:Create new base": false,
       "workspaces:Manage workspace layouts": false,
       "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
+      "graph:Open graph view": true,
       "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
       "command-palette:Open command palette": false,
-      "audio-recorder:Start/stop recording": false,
+      "audio-recorder:Start/stop recording": true,
       "templates:Insert template": false,
       "obsidian-markdown-formatting-assistant-plugin:Open Markdown Formatting Assistant": false,
       "obsidian-git:Open Git source control": false,
@@ -233,11 +234,11 @@
                   "type": "webviewer",
                   "state": {
                     "url": "https://substack.com/profile/74074896-chris-jennings/note/c-409248359",
-                    "title": "Chris Jennings (@chrisjenningsart): \"Three Arches The remains of the Abbey The Abbey was founded by King John in the 13th century before being destroyed on the orders of King Henry VIII in 1538. The abbey ruins can be seen in the grounds of the Beaulieu Estate in the New Forest area of Hampshire, England. I have…\"",
+                    "title": "Chris Jennings (@chrisjenningsart): \"Three Arches The remains of the Beaulieu Abbey The Abbey was founded by King John in the 13th century before being destroyed on the orders of King Henry VIII in 1538. The abbey ruins can be seen in the grounds of the Beaulieu Estate in the New Forest area of Hampshire, England…\"",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "Chris Jennings (@chrisjenningsart): \"Three Arches The remains of the Abbey The Abbey was founded by King John in the 13th century before being destroyed on the orders of King Henry VIII in 1538. The abbey ruins can be seen in the grounds of the Beaulieu Estate in the New Forest area of Hampshire, England. I have…\""
+                  "title": "Chris Jennings (@chrisjenningsart): \"Three Arches The remains of the Beaulieu Abbey The Abbey was founded by King John in the 13th century before being destroyed on the orders of King Henry VIII in 1538. The abbey ruins can be seen in the grounds of the Beaulieu Estate in the New Forest area of Hampshire, England…\""
                 }
               }
             ]
@@ -253,25 +254,34 @@
       }
     ]
   },
-  "active": "490ad588aeee62f5",
+  "active": "d886f93a66ee3a62",
   "lastOpenFiles": [
+    "pages/cv.md",
+    "daily/17-12-2026.md",
+    "_projects/three_segments.md",
     "_photographs/a-walk-in-the-park.md",
+    "uploads/private/IMG_5444.jpeg",
+    "uploads/IMG_5444.jpeg",
+    "daily/16-12-2026.md",
+    "uploads/photos/Yellowlines.jpeg",
+    "uploads/photos/IMG_5436 1.jpeg",
+    "uploads/IMG_5436 1.jpeg",
+    "_photographs/they-painted-the-yellow-lines-today.md",
+    "_photographs/untitled.md",
+    "uploads/IMG_5436.jpeg",
+    "daily/15-12-2026.md",
+    "daily/15-12-2026-2.md",
+    "uploads/private/IMG_5434.jpeg",
+    "uploads/IMG_5434.jpeg",
+    "daily/14-12-2026..md",
+    "daily/14-12-2026.md",
     "uploads/photos/walkinthepark7.jpeg",
     "_site/uploads/photos/walkinthepark7.jpeg",
-    "_site/uploads/photos/walkinthepark6.jpeg",
-    "uploads/photos/walkinthepark6.jpeg",
-    "_site/uploads/photos/walkinthepark5.jpeg",
-    "_site/uploads/photos/walkinthepark4.jpeg",
-    "uploads/photos/walkinthepark2.jpeg",
-    "_site/uploads/photos/walkinthepark3.jpeg",
-    "uploads/photos/walkinthepark1.jpeg",
-    "_site/uploads/photos/walkinthepark2.jpeg",
     "_photographs/three-arches-at-beaulieu-abbey.md",
     "_site/photographs/a-walk-in-the-park/index.html",
     "_site/photographs/a-walk-in-the-park",
     "_site/daily/13-12-2026/index.html",
     "_site/daily/13-12-2026",
-    "_photographs/untitled.md",
     "daily/13-12-2026.md",
     "_site/photographs/three-arches-at-beaulieu-abbey/index.html",
     "_site/photographs/three-arches-at-beaulieu-abbey",
@@ -292,14 +302,6 @@
     "_photographs/wall-in-corfu-old-town.md",
     "daily/30-11-2026.md",
     "daily/25-11-2026.md",
-    "_site/daily/unnamed.md",
-    "daily/unnamed.md",
-    "daily/29-11-2026.md",
-    "daily/28-11-2026.md",
-    "daily/27-11-2026.md",
-    "_photographs/trees-at-night.md",
-    "daily/26-11-2026.md",
-    "daily/24-11-2026.md",
     "newsletters/November 2025.canvas",
     "newsletters/Untitled 1.canvas",
     "docs/private/Teaching_Hold/Multiplatform Publishing/Assignment1.canvas",

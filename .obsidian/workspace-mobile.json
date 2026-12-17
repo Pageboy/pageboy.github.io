@@ -4,16 +4,40 @@
     "type": "split",
     "children": [
       {
-        "id": "ff6ddf86381a87cc",
+        "id": "333c4130a0ddd8b7",
         "type": "tabs",
         "children": [
           {
-            "id": "9121de69da39caa9",
+            "id": "539bbaedff5e4ae5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_photographs/a-walk-in-the-park.md",
+                "file": "_photographs/they-painted-the-yellow-lines-today.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "they-painted-the-yellow-lines-today"
+            }
+          },
+          {
+            "id": "de147f7573cce5db",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "daily/16-12-2026.md",
                 "mode": "preview",
                 "source": true,
                 "backlinks": true,
@@ -28,10 +52,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "a-walk-in-the-park"
+              "title": "16-12-2026"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -112,7 +137,7 @@
     ],
     "currentTab": 0,
     "pinned": true,
-    "pinnedSize": 411.52881649738293
+    "pinnedSize": 277.515625
   },
   "right": {
     "id": "4b2f3a5ba6f88a0d",
@@ -212,8 +237,20 @@
       "templates:Insert template": false
     }
   },
-  "active": "9121de69da39caa9",
+  "active": "de147f7573cce5db",
   "lastOpenFiles": [
+    "uploads/private/IMG_5444.jpeg",
+    "_photographs/they-painted-the-yellow-lines-today.md",
+    "daily/16-12-2026.md",
+    "_photographs/a-walk-in-the-park.md",
+    "uploads/photos/Yellowlines.jpeg",
+    "daily/15-12-2026.md",
+    "uploads/IMG_5436.jpeg",
+    "uploads/private/IMG_5434.jpeg",
+    "daily/14-12-2026..md",
+    "daily/10-12-2026.md",
+    "daily/09-12-2026.md",
+    "daily/13-12-2026.md",
     "uploads/photos/_N727775.jpeg",
     "uploads/photos/_N727760.jpeg",
     "uploads/photos/_N727761.jpeg",
@@ -221,18 +258,12 @@
     "uploads/photos/_N727763.jpeg",
     "uploads/photos/_N727756.jpeg",
     "uploads/photos/_N727766.jpeg",
-    "daily/13-12-2026.md",
-    "_photographs/a-walk-in-the-park.md",
-    "uploads/private/xmascard.jpeg",
     "daily/04-12-2026.md",
     "_portfolio/bracken-bracket.md",
-    "uploads/artwork/Bracken-bracket.jpg",
     "daily/03-12-2026.md",
     "_site/daily/03-12-2026/index.html",
     "_site/daily/03-12-2026",
     "daily/30-11-2026.md",
-    "uploads/private/Upright_tri.jpg",
-    "_site/uploads/private/Upright_tri.jpg",
     "_photographs/wall-in-corfu-old-town.md",
     "_site/daily/30-11-2026/index.html",
     "_site/daily/30-11-2026",
@@ -254,12 +285,6 @@
     "_articles/my-work-at-art-expo-bruxelles.md",
     "daily/23-11-2026.md",
     "_articles/exhibition-at-the-john-radcliffe-hospital.md",
-    "_projects/sv_paintings.md",
-    "_projects/typographyseen.md",
-    "_projects/printmaking.md",
-    "_photographs/five-photos-from-a-forest-walk.md",
-    "_articles/colour-search-november.md",
-    "daily/22-11-2026.md",
     "newsletters/Untitled.canvas",
     "newsletters/November 2025.canvas",
     "_site/Untitled.canvas",

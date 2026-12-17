@@ -1,7 +1,7 @@
 {
   "lastVersion": "4.1.16",
   "aestheticStyle": "default",
-  "positionStyle": "following",
+  "positionStyle": "top",
   "menuCommands": [
     {
       "id": "editing-toolbar:editor-undo",
@@ -395,7 +395,7 @@
   "mobileCommands": [],
   "enableMultipleConfig": false,
   "enableTopToolbar": true,
-  "enableFollowingToolbar": true,
+  "enableFollowingToolbar": false,
   "enableFixedToolbar": false,
   "appendMethod": "workspace",
   "shouldShowMenuOnSelect": false,
@@ -417,7 +417,7 @@
   "custom_fc3": "#245BDB",
   "custom_fc4": "#6425D0",
   "custom_fc5": "#646A73",
-  "isLoadOnMobile": true,
+  "isLoadOnMobile": false,
   "horizontalPosition": 0,
   "verticalPosition": 0,
   "formatBrushes": {},

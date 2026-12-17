@@ -38,8 +38,8 @@ updated: 2026-10-16
 |         1986 |                                | 16 Studios, Museum of Modern Art, Oxford                                           |
 |              |                                | Completed "Solentris", a large Kinetic sculpture for Southampton General Hospital. |
 |         1989 |                                | Completed major Sculpture at John Radcliffe Hospital, Oxford                       |
-|         2025 |                                | Art Now - Art Fair in Peckham, London    
-|         2026 |                                | John Radcliffe Hospital Main Corridor, Solo Exhibition                                            |
+|         2025 |                                | Art Now - Art Fair in Peckham, London                                              |
+|         2026 |                                | John Radcliffe Hospital Main Corridor, Solo Exhibition                             |
 |              |                                | **Employment:**                                                                    |
 |   1988 -1993 |                                | Creative Consultant, Research Machines plc                                         |
 |    1993-1995 |                                | Senior Producer and Head of Authoring, ATTICA Cybernetics (CD-ROM Publisher)       |
