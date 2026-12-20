@@ -155,3 +155,5 @@ exclude:
   - obsidian_templates
   - admin
   - bases
+  - daily
+

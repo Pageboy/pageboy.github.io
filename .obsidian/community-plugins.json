@@ -15,5 +15,6 @@
   "simple-image-inserter",
   "ink",
   "local-media-embedder",
-  "editing-toolbar"
+  "editing-toolbar",
+  "buttons"
 ]

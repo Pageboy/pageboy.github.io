@@ -1186,9 +1186,9 @@ ul.share-buttons .sr-only {
 }
 
 .post-content {
-    /* display: -webkit-box;
+    display: -webkit-box;
     display: -ms-flexbox;
-    display: flex; */
+    display: flex;
     -webkit-box-orient: horizontal;
     -webkit-box-direction: normal;
     -ms-flex-flow: row wrap;
@@ -1199,7 +1199,7 @@ ul.share-buttons .sr-only {
     justify-content: space-around;
     padding: 2px 12px;
     margin: 15px auto;
-    /* max-width: 1800px; */
+   max-width: 900px; 
   }
 
   body.art .post-content, body.series .post-content, body.tags .post-content {
@@ -1213,7 +1213,7 @@ ul.share-buttons .sr-only {
 } */
 
 .post-content p {
-    flex: 1 1 700px;
+    flex: 0 0 800px;
 }
 
 
