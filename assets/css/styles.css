@@ -228,47 +228,6 @@ img[align=right] {
 }
 
 
-/* ----------- iPad 3, 4 and Pro 9.7" ----------- */
-
-/* Portrait and Landscape */
-@media only screen
-  and (min-device-width: 768px)
-  and (max-device-width: 1024px)
-  and (-webkit-min-device-pixel-ratio: 2) {
-
-    article, .comments, .feature-image .post-content, .feature-image footer,
-    .posts .post-teaser, .site-footer, .first-post {
-        padding: 2% 5%;
-    }
-
-    .art-teaser {
-      padding: 2% 5%;
-    }
-
-}
-
-
-@media (max-width: 1000px) {
-    article, .comments, .feature-image .post-content, .feature-image footer,
-    .posts .post-teaser, .site-footer {
-        padding: 6% 4%;
-    }
-}
-
-
-@media (max-width: 768px) {
-    article, .comments, .feature-image .post-content, .feature-image footer,
-    .posts .post-teaser, .site-footer {
-        padding: 4% 6%;
-    }
-}
-
-@media (max-width: 576px) {
-    article, .comments, .feature-image .post-content, .feature-image footer,
-    .posts .post-teaser, .site-footer {
-        padding: 2% 4%;
-    }
-}
 
 .call-out {
     padding: 6% 20%
@@ -1189,13 +1148,17 @@ ul.share-buttons .sr-only {
     -webkit-box-direction: normal;
     -ms-flex-flow: row wrap;
     flex-flow: row wrap;
-    -ms-flex-pack: distribute;
+    /* -ms-flex-pack: distribute; */
     /* justify-content: center;
     justify-content: space-between; */
     justify-content: space-around;
     padding: 2px 12px;
     margin: 15px auto;
     width: 70%;
+  }
+
+  body.photographs .post-content {
+    margin: 0 auto;
   }
 
   body.project .post-content {
@@ -1206,6 +1169,7 @@ ul.share-buttons .sr-only {
   body.art .post-content, body.series .post-content, body.tags .post-content {
     display:block;
     max-width: 900px;
+    /* border:2px solid green; */
   }
 
 /* div.art {
@@ -1214,7 +1178,7 @@ ul.share-buttons .sr-only {
 } */
 
 .post-content p {
-    flex: 0 0 800px;
+    flex: 0 1 800px;
 }
 
 
@@ -1521,8 +1485,9 @@ section.box {
   padding: 12px 0 5px 0;
 }
 
-#artmain {
+#artmain, #main {
   border-bottom:none;
+  padding-top:20px;
 }
 
 /* .art header h1, .photographs header h1, .notes header h1 {
@@ -1787,4 +1752,58 @@ font-size: .8em;
     section.sale {
         width:100%;
     }
+}
+
+
+/* ----------- iPad 3, 4 and Pro 9.7" ----------- */
+
+/* Portrait and Landscape */
+@media only screen
+  and (min-device-width: 768px)
+  and (max-device-width: 1024px)
+  and (-webkit-min-device-pixel-ratio: 2) {
+
+    article, .comments, .feature-image .post-content, .feature-image footer,
+    .posts .post-teaser, .site-footer, .first-post {
+        padding: 2% 5%;
+    }
+
+    .art-teaser {
+      padding: 2% 5%;
+    }
+
+}
+
+
+@media (max-width: 1000px) {
+    article, .comments, .feature-image .post-content, .feature-image footer,
+    .posts .post-teaser, .site-footer {
+        padding: 6% 4%;
+    }
+}
+
+
+@media (max-width: 768px) {
+    article, .comments, .feature-image .post-content, .feature-image footer,
+    .posts .post-teaser, .site-footer {
+        padding: 4% 6%;
+    }
+    .post-content {
+    width:100%;
+    /* border:2px solid green; */
+  }
+}
+
+@media (max-width: 576px) {
+    article, .comments, .feature-image .post-content, .feature-image footer,
+    .posts .post-teaser, .site-footer {
+        padding: 2% 4%;
+    }
+
+    .post-content {
+    width:100%;
+    /* border:2px solid green; */
+  }
+
+
 }
