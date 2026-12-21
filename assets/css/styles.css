@@ -1202,6 +1202,11 @@ ul.share-buttons .sr-only {
    max-width: 900px; 
   }
 
+  body.project .post-content {
+    max-width: 85%;
+  }
+
+
   body.art .post-content, body.series .post-content, body.tags .post-content {
     display:block;
     max-width: 900px;
