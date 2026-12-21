@@ -19,6 +19,10 @@ collections:
     title: Projects
     output: true
     layout: project
+  photo-albums:
+    title: Photo Albums
+    output: true
+    layout: project
   series:
     title: Series
     output: true

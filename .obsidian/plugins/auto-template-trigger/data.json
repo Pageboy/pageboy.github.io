@@ -15,6 +15,10 @@
     {
       "folderPath": "_newsletters",
       "templateName": "newsletters"
+    },
+    {
+      "folderPath": "_photo-albums",
+      "templateName": "photo-album"
     }
   ],
   "disablePrompt": true,
