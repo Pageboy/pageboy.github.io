@@ -16,4 +16,4 @@ date: 2025-09-14
 updated: 2026-10-02
 ---
 
-Some photographs are film. Some are native digital.
+Some photographs are film. Some are native digital. [See also photo albums collected on my Flickr site.](https://www.chrisjennings.net/photo-albums/))

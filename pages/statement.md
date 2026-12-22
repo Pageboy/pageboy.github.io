@@ -14,7 +14,7 @@ updated: 2026-10-03
 
 All works are wall hung; mostly panels of a 32mm depth.
 
-![](/uploads/artwork/53299807933_9663242d3d_h.jpg)
+![Rose Mallow in the studio](/uploads/artwork/53299807933_9663242d3d_h.jpg)
 
 > **Rose Mallow** - UV varnished archival ink on fine art paper bonded to 2 panels 400mm x 565mm, bolted together - overall 565mm x 800mm
 

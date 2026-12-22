@@ -1490,6 +1490,10 @@ section.box {
   padding-top:20px;
 }
 
+.feature-image #main {
+   padding-top:50px !important;
+}
+
 /* .art header h1, .photographs header h1, .notes header h1 {
   font-size: 1.2em;
   padding:0;

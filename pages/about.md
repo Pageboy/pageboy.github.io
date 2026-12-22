@@ -14,7 +14,6 @@ Hello and welcome to the Chris Jennings.Art web site. You will find my recent wo
 Other work that you can find here:
 
 - [Early work before the year 2000](/earlywork)
-- [Some projects including _Megalithic Landscapes_](/projects)
 - [My photographs](https://www.chrisjennings.net/photographs)
 
 ![Studio View with Lenten Rose and Agapanthus](../uploads/inthestudio050326.jpeg "Chris and some recent work")
