@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_photographs/forest-walk-20.12.26.md",
+                "file": "_photo-albums/colours.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -64,7 +64,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "forest-walk-20.12.26"
+              "title": "colours"
             }
           }
         ],
@@ -149,7 +149,7 @@
     ],
     "currentTab": 0,
     "pinned": true,
-    "pinnedSize": 412.3463428728068
+    "pinnedSize": 318.84375
   },
   "right": {
     "id": "4b2f3a5ba6f88a0d",
@@ -231,7 +231,7 @@
         }
       }
     ],
-    "currentTab": 5
+    "currentTab": 3
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -251,8 +251,9 @@
   },
   "active": "5ad9a2f1fbcec4df",
   "lastOpenFiles": [
-    "uploads/photos/forestwalk201226-9.jpg",
+    "daily/21-12-2026.md",
     "_photographs/forest-walk-20.12.26.md",
+    "uploads/photos/forestwalk201226-9.jpg",
     "_site/uploads/photos/forestwalk201226-9.jpg",
     "_site/uploads/photos/forestwalk201226-4.jpg",
     "_site/uploads/photos/forestwalk201226-3.jpg",
@@ -262,7 +263,6 @@
     "_site/uploads/photos/forestwalk201226-7.jpg",
     "_site/uploads/photos/forestwalk201226-6.jpg",
     "_site/uploads/photos/forestwalk201226-5.jpg",
-    "uploads/photos/walkinthepark7.jpeg",
     "_photographs/they-painted-the-yellow-lines-today.md",
     "daily/18-12-2026.md",
     "_site/daily/07-10-2026/index.html",
