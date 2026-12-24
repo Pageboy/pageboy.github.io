@@ -1177,7 +1177,11 @@ ul.share-buttons .sr-only {
     margin:auto;
 } */
 
-.post-content p {
+.post-content p, .post-content ul {
+    flex: 0 1 800px;
+}
+
+.post-content > * {
     flex: 0 1 800px;
 }
 

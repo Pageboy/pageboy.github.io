@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_photo-albums/colours.md",
+                "file": "_photographs/stonehenge.md",
                 "mode": "source",
                 "source": true,
                 "backlinks": true,
@@ -64,7 +64,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "colours"
+              "title": "stonehenge"
+            }
+          },
+          {
+            "id": "93e3ef9efc5dcb25",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_photographs/stonehenge.md",
+                "mode": "source",
+                "source": true,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "stonehenge"
             }
           }
         ],
@@ -149,7 +173,7 @@
     ],
     "currentTab": 0,
     "pinned": true,
-    "pinnedSize": 318.84375
+    "pinnedSize": 420.84375
   },
   "right": {
     "id": "4b2f3a5ba6f88a0d",
@@ -231,7 +255,7 @@
         }
       }
     ],
-    "currentTab": 3
+    "currentTab": 5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -251,6 +275,14 @@
   },
   "active": "5ad9a2f1fbcec4df",
   "lastOpenFiles": [
+    "_photographs/Untitled.base",
+    "_photographs/stonehenge.md",
+    "uploads/photos/49070104827_3b1800cd84_o.jpg",
+    "uploads/photos/49070171752_a52f470408_o.jpg",
+    "uploads/photos/49044595147_7483f7fbdd_o.jpg",
+    "uploads/photos/49044372801_c2a8b137f5_o.jpg",
+    "uploads/photos/49043880528_33c2b866ba_o.jpg",
+    "_photo-albums/colours.md",
     "daily/21-12-2026.md",
     "_photographs/forest-walk-20.12.26.md",
     "uploads/photos/forestwalk201226-9.jpg",
@@ -258,11 +290,6 @@
     "_site/uploads/photos/forestwalk201226-4.jpg",
     "_site/uploads/photos/forestwalk201226-3.jpg",
     "_site/uploads/photos/forestwalk201226-2.jpg",
-    "_site/uploads/photos/forestwalk201226-8.jpg",
-    "_site/uploads/photos/forestwalk201226-1.jpg",
-    "_site/uploads/photos/forestwalk201226-7.jpg",
-    "_site/uploads/photos/forestwalk201226-6.jpg",
-    "_site/uploads/photos/forestwalk201226-5.jpg",
     "_photographs/they-painted-the-yellow-lines-today.md",
     "daily/18-12-2026.md",
     "_site/daily/07-10-2026/index.html",
@@ -287,16 +314,12 @@
     "_portfolio/bracken-bracket.md",
     "daily/03-12-2026.md",
     "_site/daily/03-12-2026/index.html",
-    "_site/daily/03-12-2026",
     "daily/30-11-2026.md",
     "_photographs/wall-in-corfu-old-town.md",
     "daily/29-11-2026.md",
     "_site/daily/unnamed.md",
     "_photographs/trees-at-night.md",
     "daily/unnamed.md",
-    "daily/28-11-2026.md",
-    "daily/27-11-2026.md",
-    "daily/26-11-2026.md",
     "newsletters/Untitled.canvas",
     "newsletters/November 2025.canvas",
     "_site/Untitled.canvas",

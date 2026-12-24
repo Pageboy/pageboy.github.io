@@ -1,5 +1,5 @@
 {
-  "sessionSecretId": "substack-session",
+  "sessionSecretId": "obsidian-to-substack-session",
   "defaultLanguage": "en",
   "translationLanguages": [
     "en",
