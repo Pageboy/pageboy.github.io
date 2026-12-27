@@ -29,8 +29,9 @@ Photographs taken in the 1970’s and 80’s. This was part of my project to pho
 
 ![Another view of the rough trilithon](/uploads/photos/49070171752_a52f470408_o.jpg)
 
-You can see a large collection of the photographs from this [project on my Flickr album here.](https://www.chrisjennings.net/photo-albums/megalithic-landscapes/)
+You can see a large collection of the photographs from album held on **Flickr**.
 
+<button onclick="location.href='[#'](https://www.chrisjennings.net/photo-albums/megalithic-landscapes/)">See the Flickr Album</button>
 
 ![A view of the central stones](/uploads/photos/49070104827_3b1800cd84_o.jpg)
 
@@ -60,3 +61,4 @@ You can see a large collection of the photographs from this [project on my Flick
 - 2024 Stonehenge, Sighting the Sun, Clive Ruggles, Amanda Chadburn
 
 [I have created an ebook - “Megalithic Landscapes” available for free from the AppleBook store here.](https://notes.chrisjennings.net/eBooks/Megalithic%20Landscapes/) 
+

@@ -49,10 +49,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_photographs/stonehenge.md",
+                "file": "_photographs/a-walk-in-the-park.md",
                 "mode": "source",
-                "source": true,
-                "backlinks": true,
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -64,7 +66,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "stonehenge"
+              "title": "a-walk-in-the-park"
             }
           },
           {
@@ -102,45 +104,15 @@
     "type": "mobile-drawer",
     "children": [
       {
-        "id": "067faf30219200de",
-        "type": "leaf",
-        "state": {
-          "type": "file-explorer",
-          "state": {
-            "sortOrder": "byCreatedTime",
-            "autoReveal": false,
-            "showSearch": false,
-            "searchQuery": ""
-          },
-          "icon": "lucide-folder-closed",
-          "title": "Files"
-        }
-      },
-      {
-        "id": "d4f01a57926afbdc",
-        "type": "leaf",
-        "state": {
-          "type": "search",
-          "state": {
-            "query": "",
-            "matchingCase": true,
-            "explainSearch": false,
-            "collapseAll": false,
-            "extraContext": false,
-            "sortOrder": "alphabetical"
-          },
-          "icon": "lucide-search",
-          "title": "Search"
-        }
-      },
-      {
         "id": "5fd8f78238168486",
         "type": "leaf",
         "state": {
           "type": "tag",
           "state": {
             "sortOrder": "frequency",
-            "useHierarchy": true
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
           },
           "icon": "lucide-tags",
           "title": "Tags"
@@ -169,11 +141,43 @@
           "icon": "lucide-archive",
           "title": "All properties"
         }
+      },
+      {
+        "id": "5fd9f431487a5e31",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "1bf5a360b5ad0a1a",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "byRelevance"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
       }
     ],
-    "currentTab": 0,
+    "currentTab": 3,
     "pinned": true,
-    "pinnedSize": 420.84375
+    "pinnedSize": 435.84375
   },
   "right": {
     "id": "4b2f3a5ba6f88a0d",
@@ -275,6 +279,7 @@
   },
   "active": "5ad9a2f1fbcec4df",
   "lastOpenFiles": [
+    "Untitled.canvas",
     "_photographs/Untitled.base",
     "_photographs/stonehenge.md",
     "uploads/photos/49070104827_3b1800cd84_o.jpg",
@@ -323,7 +328,6 @@
     "newsletters/Untitled.canvas",
     "newsletters/November 2025.canvas",
     "_site/Untitled.canvas",
-    "Untitled.canvas",
     "docs/Teaching/DigitalProduct/Assignment 2.canvas",
     "docs/Teaching/DigitalProduct/assignment1.canvas"
   ]

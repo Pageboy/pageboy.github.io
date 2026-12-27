@@ -23,5 +23,6 @@
     "downscalePercent": 72
   },
   "newFileLocation": "current",
-  "strictLineBreaks": false
+  "strictLineBreaks": false,
+  "defaultViewMode": "preview"
 }

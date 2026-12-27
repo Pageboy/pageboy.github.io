@@ -7,6 +7,8 @@
   "autoPushInterval": 0,
   "autoPullInterval": 0,
   "autoPullOnBoot": false,
+  "gitTimeout": 120,
+  "importShellEnvironment": true,
   "autoCommitGlobMode": "exclude",
   "autoCommitGlobs": "",
   "disablePush": false,
@@ -24,7 +26,7 @@
   "customMessageOnAutoBackup": false,
   "autoBackupAfterFileChange": false,
   "treeStructure": false,
-  "gitServerPasswordSecret": "obsidian-git-password",
+  "gitServerPasswordSecret": "obsidian-git",
   "refreshSourceControl": true,
   "basePath": "",
   "differentIntervalCommitAndPush": false,
@@ -33,6 +35,7 @@
   "showedMobileNotice": true,
   "refreshSourceControlTimer": 7000,
   "showBranchStatusBar": true,
+  "conflictResolutionMode": "both",
   "setLastSaveToLastCommit": false,
   "submoduleRecurseCheckout": false,
   "gitDir": "",
@@ -68,6 +71,8 @@
     },
     "textColorCss": "var(--text-muted)",
     "ignoreWhitespace": false,
-    "gutterSpacingFallbackLength": 5
+    "gutterSpacingFallbackLength": 5,
+    "lastShownAuthorDisplay": "initials",
+    "lastShownDateTimeFormatOptions": "date"
   }
 }

@@ -286,6 +286,21 @@ a.button_nft:hover {
     text-decoration: none
 }
 
+button {
+    border-radius: 0.3em;
+    border: 1px solid;
+    display:inline-block;
+    width:auto;
+    margin: 0;
+    padding: 0.5em 0.75em;
+    background-color: #23647f;
+    color: #ffffff !important;
+}
+
+p:has(button) {
+    text-align: center;
+}
+
 .body-link:hover, article a:hover, .posts .post-teaser p a:hover {
     text-decoration: underline;
     color: #22527b
@@ -1289,7 +1304,7 @@ code, kbd, pre, samp {
 button, input, optgroup, select, textarea {
     color: inherit;
     font: inherit;
-    margin: 0
+    /* margin: 0 */
 }
 
 button {
