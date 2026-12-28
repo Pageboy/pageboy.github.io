@@ -13,9 +13,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "obsidian_templates/button.md",
+                "file": "_portfolio/ochiba-2-arcs.md",
                 "mode": "source",
-                "source": true,
+                "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "button"
+              "title": "ochiba-2-arcs"
             }
           }
         ],
@@ -218,9 +218,16 @@
   },
   "active": "5e34f0c43e715320",
   "lastOpenFiles": [
+    "_portfolio/ochiba-2-arcs.md",
+    "_site/portfolio/ochiba-2-arcs/index.html",
+    "_site/portfolio/ochiba-2-arcs",
+    "obsidian_templates/portfolio.md",
+    "_portfolio/firethorn.md",
+    "obsidian_templates/button.md",
+    "_site/uploads/artwork/ochiba_arcs.jpg",
+    "uploads/artwork/ochiba_arcs.jpg",
     "_photographs/stonehenge.md",
     "_articles/2019-12-10-the-naming-of-colours.md",
-    "obsidian_templates/button.md",
     "Untitled.canvas",
     "_photographs/forest-walk-20.12.26.md",
     "daily/24-12-2026.md",
@@ -238,8 +245,6 @@
     "uploads/photos/49044595147_7483f7fbdd_o.jpg",
     "uploads/photos/49044595147_7483f7fbdd_o-2.jpg",
     "uploads/photos/49043880528_33c2b866ba_o.jpg",
-    "uploads/photos/49044372801_c2a8b137f5_o.jpg",
-    "uploads/photos/49070171752_a52f470408_o.jpg",
     "_photographs/stonehenge..md",
     "_photo-albums/leaves-and-grasses.md",
     "_photo-albums/typographyseen.md",
@@ -256,15 +261,9 @@
     "_site/photo-albums/untitled.md",
     "_photo-albums/bridges.md",
     "_site/photo-albums/bridges/index.html",
-    "_site/photo-albums/bridges",
     "_photo-albums/arcs-and-arches.md",
-    "_site/photo-albums/arcs-and-arches/index.html",
     "_photo-albums/church-mass-clocks.md",
     "_photo-albums/wallmarkings.md",
-    "_photo-albums/rust.md",
-    "_photo-albums/walls.md",
-    "_photo-albums/thebookinart.md",
-    "_photo-albums/megalithic-landscapes.md",
     "newsletters/November 2025.canvas",
     "newsletters/Untitled 1.canvas",
     "docs/private/Teaching_Hold/Multiplatform Publishing/Assignment1.canvas",
