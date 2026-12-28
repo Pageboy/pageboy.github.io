@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_photographs/a-walk-in-the-park.md",
+                "file": "_photographs/stonehenge.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -66,7 +66,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "a-walk-in-the-park"
+              "title": "stonehenge"
             }
           },
           {
@@ -148,7 +148,7 @@
         "state": {
           "type": "file-explorer",
           "state": {
-            "sortOrder": "alphabetical",
+            "sortOrder": "byModifiedTime",
             "autoReveal": false,
             "showSearch": false,
             "searchQuery": ""
@@ -177,7 +177,7 @@
     ],
     "currentTab": 3,
     "pinned": true,
-    "pinnedSize": 435.84375
+    "pinnedSize": 420.84375
   },
   "right": {
     "id": "4b2f3a5ba6f88a0d",
@@ -279,9 +279,11 @@
   },
   "active": "5ad9a2f1fbcec4df",
   "lastOpenFiles": [
+    "obsidian_templates/button.md",
+    "_photographs/stonehenge.md",
+    "_photographs/a-walk-in-the-park.md",
     "Untitled.canvas",
     "_photographs/Untitled.base",
-    "_photographs/stonehenge.md",
     "uploads/photos/49070104827_3b1800cd84_o.jpg",
     "uploads/photos/49070171752_a52f470408_o.jpg",
     "uploads/photos/49044595147_7483f7fbdd_o.jpg",
@@ -309,7 +311,6 @@
     "_site/daily/18-12-2026/index.html",
     "_site/daily/18-12-2026",
     "daily/16-12-2026.md",
-    "_photographs/a-walk-in-the-park.md",
     "daily/15-12-2026.md",
     "daily/14-12-2026..md",
     "daily/10-12-2026.md",

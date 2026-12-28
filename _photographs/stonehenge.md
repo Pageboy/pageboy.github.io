@@ -31,7 +31,7 @@ Photographs taken in the 1970’s and 80’s. This was part of my project to pho
 
 You can see a large collection of the photographs from album held on **Flickr**.
 
-<button onclick="location.href='[#'](https://www.chrisjennings.net/photo-albums/megalithic-landscapes/)">See the Flickr Album</button>
+<button onclick="location.href='https://www.chrisjennings.net/photo-albums/megalithic-landscapes/'">See the Flickr Album</button>
 
 ![A view of the central stones](/uploads/photos/49070104827_3b1800cd84_o.jpg)
 

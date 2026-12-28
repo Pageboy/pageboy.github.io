@@ -13,9 +13,9 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_photographs/stonehenge.md",
+                "file": "obsidian_templates/button.md",
                 "mode": "source",
-                "source": false,
+                "source": true,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "stonehenge"
+              "title": "button"
             }
           }
         ],
@@ -218,9 +218,10 @@
   },
   "active": "5e34f0c43e715320",
   "lastOpenFiles": [
+    "_photographs/stonehenge.md",
+    "_articles/2019-12-10-the-naming-of-colours.md",
     "obsidian_templates/button.md",
     "Untitled.canvas",
-    "_photographs/stonehenge.md",
     "_photographs/forest-walk-20.12.26.md",
     "daily/24-12-2026.md",
     "_site/photographs/stonehenge/index.html",
